@@ -45,7 +45,7 @@ header h1 {
 .search-form {
   display: flex;
   gap: 8px;
-  max-width: 480px;
+  max-width: 600px;
   margin: 0 auto;
 }
 
@@ -136,9 +136,18 @@ header h1 {
   margin-top: 4px;
 }
 
-.current-weather-header img {
-  width: 80px;
-  height: 80px;
+.weather-icon {
+  font-size: 64px;
+  line-height: 1;
+}
+
+.weather-icon.small {
+  font-size: 36px;
+  margin: 8px 0;
+}
+
+.current-weather-header p.last-updated {
+  font-size: 0.8rem;
 }
 
 .current-weather-details {
@@ -214,10 +223,6 @@ header h1 {
   margin-bottom: 8px;
 }
 
-.forecast-card img {
-  width: 50px;
-  height: 50px;
-}
 
 .forecast-card .temp-high {
   font-size: 1.2rem;
@@ -271,4 +276,27 @@ header h1 {
   .search-form {
     flex-direction: column;
   }
+}
+
+/* Secondary button & attribution */
+.search-form button.secondary {
+  background: transparent;
+  color: var(--text-light);
+  border: 2px solid currentColor;
+  white-space: nowrap;
+}
+
+.search-form button.secondary:hover {
+  background: var(--border);
+}
+
+.attribution {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+.attribution a {
+  color: inherit;
 }
